@@ -1,0 +1,27 @@
+{
+  "user_id": "default_user",
+  "created_at": "2026-03-24T12:44:46.549986",
+  "baseline_completed": false,
+  "training_days": 0,
+  "last_training_date": null,
+  "best_schulte_time": Infinity,
+  "best_stop_success_rate": 0,
+  "best_working_memory_score": 0,
+  "recent_training": [],
+  "personal_constraints": {
+    "daily_max_minutes": 15,
+    "module_max_rounds": 2,
+    "fragmented_mode": true
+  },
+  "difficulty_settings": {
+    "schulte_table": {
+      "size": 5
+    },
+    "stop_task": {
+      "stop_probability": 0.2
+    },
+    "working_memory": {
+      "sequence_length": 3
+    }
+  }
+}
